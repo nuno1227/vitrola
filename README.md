@@ -11,18 +11,18 @@ Uma tela só, na cor da capa que está tocando.
 
 </div>
 
-![Vitrola tocando: capa grande e controles à esquerda, playlists em fileira no alto e a lista de músicas à direita, tudo num fundo azul-petróleo tirado da capa](images/vitrola-tocando.png)
+![Vitrola tocando: capa grande e controles à esquerda, playlists em fileira no alto e a lista de músicas à direita, tudo num fundo roxo tirado da capa de Currents, do Tame Impala](images/vitrola-tocando.png)
 
 ## Muda com a música
 
 A janela inteira, até a barra de título, pega a cor mais forte da capa. O texto continua legível em qualquer uma.
 
-| ![Janela em azul-violeta](images/vitrola-cor-1.png) | ![Janela em verde](images/vitrola-cor-2.png) | ![Janela em roxo](images/vitrola-cor-3.png) |
+| ![Espresso, de Sabrina Carpenter, com a janela em azul](images/vitrola-cor-1.png) | ![Homem com H, de Ney Matogrosso, com a janela em verde-azulado](images/vitrola-cor-2.png) | ![Save Your Tears, de The Weeknd, com a janela em marrom](images/vitrola-cor-3.png) |
 |---|---|---|
 
 ## Encolhe quando atrapalha
 
-<img align="right" width="250" src="images/vitrola-janelinha.png" alt="Janelinha: a capa ocupa o alto, com os controles e a fileira de playlists embaixo">
+<img align="right" width="250" src="images/vitrola-janelinha.png" alt="Janelinha tocando Midnight City, do M83: a capa ocupa o alto, com os controles e a fileira de playlists embaixo">
 
 Um botão transforma a janela na **Janelinha**: a capa, os controles e as suas playlists num canto da tela. Outro clique traz a janela grande de volta.
 
@@ -94,7 +94,7 @@ Daí em diante é só abrir. O Soloist vence a cada 90 dias, e a Vitrola busca a
 
 ---
 
-As capas, músicas e artistas das imagens são inventados.
+As capas nas imagens pertencem aos seus artistas e gravadoras e aparecem só para mostrar o app em uso.
 
 App independente, sem vínculo com o Spotify. Spotify é marca da Spotify AB. O código-fonte não é público. Os avisos dos projetos usados vão junto com o instalador.
 
