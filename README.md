@@ -4,8 +4,8 @@
 
 # Vitrola
 
-Um player leve para a sua conta Spotify Premium, no Windows.<br>
-A janela inteira na cor da capa que está tocando.
+Player leve para ouvir o Spotify Premium no Windows.<br>
+A janela muda de cor com a capa da música.
 
 [**Baixar a Vitrola**](https://github.com/nuno1227/vitrola/releases/latest/download/Vitrola-Setup-x64.exe) · [Versões e SHA-256](https://github.com/nuno1227/vitrola/releases) · [Como configurar](#primeira-vez)
 
@@ -15,12 +15,12 @@ A janela inteira na cor da capa que está tocando.
 
 ## Muda com a música
 
-A janela inteira, até a barra de título, pega a cor mais forte da capa, e os botões usam a segunda. O texto continua legível em qualquer uma.
+A cor principal da capa tinge a janela inteira, incluindo a barra de título. Os botões usam uma segunda cor da capa.
 
 | ![Espresso, de Sabrina Carpenter, com a janela em azul](images/vitrola-cor-1.png) | ![Homem com H, de Ney Matogrosso, com a janela em verde-azulado](images/vitrola-cor-2.png) | ![Save Your Tears, de The Weeknd, com a janela em marrom](images/vitrola-cor-3.png) |
 |---|---|---|
 
-## Encolhe quando atrapalha
+## Janelinha
 
 <img align="right" width="250" src="images/vitrola-janelinha.png" alt="Janelinha tocando Midnight City, do M83: a capa ocupa o alto, com os controles e a fileira de playlists embaixo">
 
@@ -28,17 +28,17 @@ Um botão transforma a janela na **Janelinha**: a capa, os controles e as suas p
 
 Nem precisa abrir: passe o mouse no ícone da barra de tarefas e **volte, pause ou avance** pela miniatura.
 
-**Também tem**
+<br clear="right">
+
+## Biblioteca e reprodução
 
 - Playlists e álbuns salvos na lateral, com filtro.
-- Início com as tocadas há pouco e as mais ouvidas do mês.
+- Início com um disco de vinil da faixa atual, as músicas recentes e as mais ouvidas do mês.
 - **Me surpreenda** sorteia algo da sua biblioteca.
 - Busca no catálogo inteiro enquanto você digita.
 - Fila, aleatório, repetição e volume.
 - Um clique toca. O **+** põe na fila.
 - Ao abrir, a última música que você ouviu já está lá.
-
-<br clear="right">
 
 ## Pesa pouco
 
@@ -50,14 +50,27 @@ O som sai pelo Soloist, o player oficial do Spotify para outros apps. Ele roda �
 
 ## Primeira vez
 
-Você precisa do **Windows 10 ou 11 de 64 bits** e de uma conta **Spotify Premium**. O Spotify exige os passos abaixo de qualquer app que não seja o dele; é uma vez só.
+Você precisa do **Windows 10 ou 11 (x64)** e de uma conta **Spotify Premium**. Na primeira abertura, você conecta sua conta à biblioteca e configura o Soloist para tocar no PC.
 
-1. **Instale.** Baixe e abra o [instalador](https://github.com/nuno1227/vitrola/releases/latest/download/Vitrola-Setup-x64.exe). Ele não pede administrador. Como não tem assinatura digital paga, o Windows pode mostrar um aviso azul: clique em **Mais informações → Executar assim mesmo**.
-2. **Entre na conta.** No [painel de desenvolvedor do Spotify](https://developer.spotify.com/dashboard), crie um app com **Web API** marcado e cadastre `http://127.0.0.1:8888/callback` em *Redirect URIs*. Cole o **Client ID** na Vitrola e autorize no navegador.
-3. **Ligue o som.** Clique em **Resolver → Baixar**. Depois crie uma chave no [painel do Soloist](https://developer.spotify.com/dashboard/soloist) e cole na Vitrola.
-4. **Pareie.** No Spotify do celular ou do PC, na mesma rede, toque no ícone de dispositivos e escolha **Vitrola**.
+1. **Instale a Vitrola.** Abra o [instalador](https://github.com/nuno1227/vitrola/releases/latest/download/Vitrola-Setup-x64.exe). Ele roda sem administrador. O Windows pode mostrar um aviso de segurança porque o instalador não tem assinatura digital. Você pode conferir o SHA-256 antes de executar.
+2. **Conecte sua conta.** No [painel de desenvolvedor do Spotify](https://developer.spotify.com/dashboard), crie um app com **Web API** marcada. Em **Redirect URIs**, salve `http://127.0.0.1:8888/callback` exatamente como está. Copie o **Client ID** para a Vitrola e autorize no navegador.
+3. **Configure o som.** Na Vitrola, clique em **Resolver → Baixar**. Gere sua chave pessoal no [painel do Soloist](https://developer.spotify.com/dashboard/soloist) e cole na Vitrola.
+4. **Pareie pelo Spotify.** Deixe a Vitrola aberta. No app oficial do Spotify, em um celular ou PC na mesma rede, abra a lista de dispositivos e escolha **Vitrola**. Dê play para concluir.
 
-Daí em diante é só abrir. O Soloist vence a cada 90 dias, e a Vitrola busca a versão nova sozinha. O acesso à conta vale 6 meses; depois, é só entrar de novo.
+Cada versão do Soloist vale por 90 dias a partir da compilação, e a Vitrola baixa a atualização automaticamente. Se a autorização da conta expirar, entre de novo pela Vitrola.
+
+<details>
+<summary><strong>Como conferir o SHA-256 do instalador</strong></summary>
+
+Abra o PowerShell na pasta onde baixou o instalador e execute:
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Vitrola-Setup-x64.exe
+```
+
+Compare o valor de **Hash** com o SHA-256 na página da [versão que você baixou](https://github.com/nuno1227/vitrola/releases). Se o valor corresponder e o Windows mostrar o aviso, selecione **Mais informações → Executar assim mesmo** para continuar.
+
+</details>
 
 <details>
 <summary><strong>Atalhos</strong></summary>
