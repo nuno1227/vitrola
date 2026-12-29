@@ -5,17 +5,17 @@
 # Vitrola
 
 Um player leve para a sua conta Spotify Premium, no Windows.<br>
-Uma tela só, na cor da capa que está tocando.
+A janela inteira na cor da capa que está tocando.
 
 [**Baixar a Vitrola**](https://github.com/nuno1227/vitrola/releases/latest/download/Vitrola-Setup-x64.exe) · [Versões e SHA-256](https://github.com/nuno1227/vitrola/releases) · [Como configurar](#primeira-vez)
 
 </div>
 
-![Vitrola tocando: capa grande e controles à esquerda, playlists em fileira no alto e a lista de músicas à direita, tudo num fundo roxo tirado da capa de Currents, do Tame Impala](images/vitrola-tocando.png)
+![Início da Vitrola: a biblioteca na lateral, a busca no alto, um disco de vinil com a capa que está tocando, atalhos e músicas recentes, tudo num roxo tirado da capa de Currents, do Tame Impala](images/vitrola-tocando.png)
 
 ## Muda com a música
 
-A janela inteira, até a barra de título, pega a cor mais forte da capa. O texto continua legível em qualquer uma.
+A janela inteira, até a barra de título, pega a cor mais forte da capa, e os botões usam a segunda. O texto continua legível em qualquer uma.
 
 | ![Espresso, de Sabrina Carpenter, com a janela em azul](images/vitrola-cor-1.png) | ![Homem com H, de Ney Matogrosso, com a janela em verde-azulado](images/vitrola-cor-2.png) | ![Save Your Tears, de The Weeknd, com a janela em marrom](images/vitrola-cor-3.png) |
 |---|---|---|
@@ -30,7 +30,9 @@ Nem precisa abrir: passe o mouse no ícone da barra de tarefas e **volte, pause 
 
 **Também tem**
 
-- Curtidas, playlists e álbuns salvos numa fileira só.
+- Playlists e álbuns salvos na lateral, com filtro.
+- Início com as tocadas há pouco e as mais ouvidas do mês.
+- **Me surpreenda** sorteia algo da sua biblioteca.
 - Busca no catálogo inteiro enquanto você digita.
 - Fila, aleatório, repetição e volume.
 - Um clique toca. O **+** põe na fila.
@@ -42,12 +44,9 @@ Nem precisa abrir: passe o mouse no ícone da barra de tarefas e **volte, pause 
 
 É um programa nativo, escrito em Rust, sem navegador embutido.
 
-| | Memória | CPU, de um núcleo |
-|---|---|---|
-| Tocando, janela aberta | 12 MB | 0% |
-| Maximizada, rolando a lista sem parar | 18 MB | 28% |
+Tocando com a janela aberta, a Vitrola usa 12 MB de memória e menos de 1% de um núcleo do processador.
 
-O som sai pelo Soloist, o player oficial do Spotify para outros apps. Ele roda à parte e usa de 40 a 90 MB. Medido num PC com Windows 11, em memória privada.
+O som sai pelo Soloist, o player oficial do Spotify para outros apps. Ele roda à parte e usa de 40 a 90 MB. Medidas em memória privada, no Windows.
 
 ## Primeira vez
 
